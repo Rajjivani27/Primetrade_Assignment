@@ -1,0 +1,7 @@
+django #Latest Version
+djangorestframework #Latest Version
+django-cors-headers
+djangorestframework-simplejwt
+ipython #For enhnaced interactive shell for python
+mysqlclient #Latest Version
+drf-yasg
